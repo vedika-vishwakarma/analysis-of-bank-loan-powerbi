@@ -81,6 +81,3 @@ You can find images of the dashboards in the `Output` directory of this reposito
 #### Details Dashboard
 ![Details Dashboard](/Output/Details.png)
 
-### Contributing
-
-Contributions to enhance the analysis or add new features are welcome! If you have any suggestions, ideas, or bug fixes, feel free to open an issue or submit a pull request.
